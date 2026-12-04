@@ -55,6 +55,6 @@ issued:
 pdf: https://raw.githubusercontent.com/mlresearch/v322/main/assets/lopez-cardona26a/lopez-cardona26a.pdf
 extras:
 - label: Supplementary PDF
-  link: https://raw.githubusercontent.com/mlresearch/v322/main/assets/assets/lopez-cardona26a/lopez-cardona26a-supp.pdf
+  link: https://raw.githubusercontent.com/mlresearch/v322/main/assets/lopez-cardona26a/lopez-cardona26a-supp.pdf
 # Format based on Martin Fenner's citeproc: https://blog.front-matter.io/posts/citeproc-yaml-for-bibliographies/
 ---
